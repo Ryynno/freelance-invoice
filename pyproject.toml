@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freelance-invoice"
+dynamic = ["version"]
+description = "Turn a simple text file into a professional PDF invoice."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Ryno van de Vorst" }]
+keywords = ["invoice", "freelance", "pdf", "small business"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = ["fpdf2>=2.7.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+freelance-invoice = "freelance_invoice.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ryynno/freelance-invoice"
+Issues = "https://github.com/Ryynno/freelance-invoice/issues"
+Funding = "https://github.com/sponsors/Ryynno"
+
+[tool.setuptools.dynamic]
+version = { attr = "freelance_invoice.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

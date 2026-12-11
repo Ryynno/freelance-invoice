@@ -1,0 +1,12 @@
+# This file adds a ❤️ "Sponsor" button to the top of your repository on GitHub.
+# Remove the # from each platform you use and add your username.
+# The button only appears once at least one line below is filled in.
+# See GITHUB_GUIDE.md, section 3, for how to set up each platform.
+
+# github: [Ryynno]          # GitHub Sponsors (you must apply and be approved first)
+# ko_fi: your-kofi-name            # https://ko-fi.com
+# buy_me_a_coffee: your-name       # https://buymeacoffee.com
+# liberapay: your-name             # https://liberapay.com
+# open_collective: your-project    # https://opencollective.com
+# polar: your-name                 # https://polar.sh
+# custom: ["https://www.paypal.me/your-name"]   # any other link (up to 4)
